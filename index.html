@@ -65,18 +65,11 @@
 
 <!-- HERO -->
 <header class="hero">
+  <h1 class="sr-only">Happy Garden</h1>
   <img class="hero-img" src="images/home-hero.jpg" alt="Happy Garden band photo with the band's name overlaid in bold orange lettering, set in a garden">
   <div class="hero-scrim"></div>
   <div class="scroll-cue"><span class="line"></span>Scroll</div>
 </header>
-
-<div class="wrap">
-  <div class="hero-intro">
-    <h1 class="sr-only">Happy Garden</h1>
-    <p class="hero-eyebrow">Welcome to the garden!</p>
-    <p class="hero-tagline">A six-piece <em>growing something loud</em> in the London jazz scene, with afrobeat grooves, jungle breaks and grungy rock folded into joyful, colour-soaked live shows.</p>
-  </div>
-</div>
 
 <main class="wrap">
 
@@ -94,28 +87,24 @@
         <img src="images/ep-cover.jpg" alt="The Happy Garden EP cover art, an illustrated tree full of tiny creatures, by Holly McGinty">
       </div>
       <div class="latest-copy">
-        <span class="shop-tag">OUT NOW</span>
         <h3>The Happy Garden EP</h3>
-        <p> We're so proud to have finally released our first EP "Happy garden" earlier this year! These are some of the first tunes you ever wrote, that encapsulate our early sound and vision, and that mean alot to us! The EP was truly brought to life by Holly Mcginty who drew our incredible cover art, showing some of the critters and creatures that party every day in the Happy Garden. </p>
+        <p> We're so proud to have finally released our first EP "Happy garden" earlier this year! These are some of the first tunes you ever wrote, that encapsulate our early sound and vision, and that mean alot to us! The EP was truly brought to life by Holly Mcginty who drew our incredible cover art, showing some of the critters and creatures that party every day in the Happy Garden </p>
         
       </div>
     </div>
 
     <div class="latest-teasers">
       <div class="teaser-item release">
-        <span class="up-tag">Coming soon</span>
         <h4 class="teaser-title">Rivers and Reptiles EP</h4>
         <p class="teaser-desc">Our next EP "Rivers and Reptiles" is recorded and in the works! We've had so much fun putting this together, and can't wait to share it with you very soon.</p>
       </div>
       <div class="teaser-item video">
-        <span class="up-tag">Coming soon</span>
-        <h4 class="teaser-title">Croc - Music Video</h4>
-        <p class="teaser-desc"> New single ALERT. Croc is coming this August along with its own live studio video shot by Roo Sergent. </p>
+        <h4 class="teaser-title">Croc Music Video!</h4>
+        <p class="teaser-desc"> New single ALERT. Croc is coming to streaming and Youtube this August along with its own live studio video shot by Roo Sergent! </p>
       </div>
-      <div class="teaser-item memorial">
-        <img class="memorial-photo" src="images/chris-memorial.jpg" alt="Chris, Happy Garden's saxophonist, black and white portrait">
-        <h4 class="teaser-title">In Loving Memory of Chris <span class="memorial-dates">(2018–2026)</span></h4>
-        <p class="teaser-desc">Our beloved saxophonist Chris. Taken from us too young. Snatched from this world. He will be missed.</p>
+      <div class="teaser-item news">
+        <h4 class="teaser-title">Mo Travels the World</h4>
+        <p class="teaser-desc">Our bass player has embarked on a mission to Mexico, and we miss him very much. He'll be back soon, we hope, and till that day comes we all cry every night :( </p>
       </div>
     </div>
   </section>
@@ -134,7 +123,10 @@
         <ul class="upcoming-list">
           <li>
             <span class="up-name">Shambala Festival</span>
-            <span class="up-tag live">Confirmed</span>
+          </li>
+          <li>
+            <span class="up-name">Ronnie Scott's</span>
+            <span class="up-date">8 December</span>
           </li>
         </ul>
         <div class="shows-photo">
@@ -146,15 +138,13 @@
         <ul class="upcoming-list">
           <li>
             <span class="up-name">Croc <span style="color:var(--muted); font-weight:400; font-size:0.9rem;">(Single)</span></span>
-            <span class="up-tag">Coming soon</span>
+            <span class="up-date">August</span>
           </li>
           <li>
             <span class="up-name">Elf Rave <span style="color:var(--muted); font-weight:400; font-size:0.9rem;">(Single)</span></span>
-            <span class="up-tag">Coming soon</span>
           </li>
           <li>
             <span class="up-name">Rivers and Reptiles <span style="color:var(--muted); font-weight:400; font-size:0.9rem;">(EP)</span></span>
-            <span class="up-tag">Date TBA</span>
           </li>
         </ul>
       </div>
@@ -301,22 +291,6 @@
 
     console.log('%c🌿 Welcome to the garden\'s secret spot!', 'font-size:16px; font-weight:bold; color:#eca103;');
     console.log('%cThanks for poking around under the hood. Come say hi at a show sometime.', 'font-size:12px; color:#1e2a32;');
-
-    // A little joke for anyone who clicks on Chris.
-    var memorial = document.querySelector('.teaser-item.memorial');
-    if(memorial){
-      var memorialDesc = memorial.querySelector('.teaser-desc');
-      var originalText = memorialDesc.textContent;
-      var jokeText = "Thank you for clicking on Chris. He came back to life. You have saved him.";
-      var showingJoke = false;
-      memorial.addEventListener('click', function(){
-        memorial.classList.remove('shake');
-        void memorial.offsetWidth; // restart animation if clicked repeatedly
-        memorial.classList.add('shake');
-        showingJoke = !showingJoke;
-        memorialDesc.textContent = showingJoke ? jokeText : originalText;
-      });
-    }
   })();
 </script>
 </body>

@@ -169,6 +169,19 @@
     object-fit: cover;
     object-position: center 30%;
   }
+  @media (max-width: 860px){
+    /* On narrow screens, filling a tall viewport crops the band name off the
+       sides of the wide hero image. Let the image set its own height instead. */
+    .hero{
+      min-height: 0;
+      aspect-ratio: 1561 / 1008;
+    }
+    .hero-img{
+      position: static;
+      height: auto;
+      object-fit: contain;
+    }
+  }
   .hero-scrim{
     position:absolute; inset:0;
     background:
@@ -497,6 +510,10 @@
   }
   .upcoming-list li:first-child{ padding-top:0; }
   .up-name{ font-family: var(--display); font-size:1.25rem; font-weight:600; }
+  .up-date{
+    font-family: var(--mono); font-size: 0.8rem; color: var(--muted);
+    white-space:nowrap; letter-spacing: 0.03em;
+  }
   .up-tag{
     font-family: var(--mono); font-size: 0.7rem; text-transform:uppercase; letter-spacing:0.08em;
     padding: 4px 10px; border-radius:100px; border: 1px solid rgba(21,104,138,0.25);
@@ -671,34 +688,17 @@
     display:grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
   }
   .teaser-item{
-    border: 1px solid var(--line-strong); border-radius: 14px;
-    border-top: 3px solid transparent;
+    border: none; border-radius: 14px;
     padding: 26px 24px;
     background: var(--soil-2);
     display:flex; flex-direction:column; gap: 10px;
     min-width: 0;
   }
-  .teaser-item.release{
-    background: linear-gradient(155deg, rgba(92,122,63,0.16), rgba(92,122,63,0.04));
-    border-top-color: var(--leaf);
-  }
-  .teaser-item.video{
-    background: linear-gradient(155deg, rgba(226,129,31,0.18), rgba(226,129,31,0.05));
-    border-top-color: var(--marigold);
-  }
-  .teaser-item.memorial{
-    background: linear-gradient(155deg, rgba(30,42,50,0.1), rgba(30,42,50,0.03));
-    border-top-color: var(--muted);
-  }
+  .teaser-item.release{ background: #d6ebf7; }
+  .teaser-item.video{ background: #f8dcd8; }
+  .teaser-item.news{ background: #fbeecd; }
   .teaser-title{ font-family: var(--display); font-weight:600; font-size: 1.15rem; margin:0; }
-  .teaser-desc{ color: var(--muted); font-size: 0.92rem; line-height:1.55; margin:0; }
-  .teaser-item.memorial{ align-items:center; text-align:center; }
-  .memorial-photo{
-    width: 84px; height: 84px; border-radius: 50%; object-fit:cover;
-    border: 3px solid var(--soil);
-    box-shadow: 0 6px 16px rgba(30,42,50,0.18);
-  }
-  .memorial-dates{ color: var(--muted); font-weight:400; font-size: 0.85rem; }
+  .teaser-desc{ color: #4a565e; font-size: 0.92rem; line-height:1.55; margin:0; }
   @media (max-width: 860px){
     .latest-teasers{ grid-template-columns: 1fr; }
   }
@@ -778,7 +778,7 @@
     gap: 40px;
   }
   .shop-card{
-    border: 1px solid var(--line-strong);
+    border: none;
     border-radius: 16px;
     overflow:hidden;
     background: var(--soil-2);
@@ -909,10 +909,15 @@
   .shop-grid.balanced .shop-card-img{
     aspect-ratio: 4/5;
     padding: 28px;
-    background:
-      radial-gradient(ellipse at center, rgba(30,42,50,0.05) 0%, rgba(30,42,50,0) 70%),
-      var(--soil-2);
+    background: var(--soil-2);
   }
+  /* Give each shop card its own solid pastel backdrop. */
+  .shop-grid.balanced .shop-card:nth-child(1) .shop-card-img{ background: #d6ebf7; }
+  .shop-grid.balanced .shop-card:nth-child(2) .shop-card-img{ background: #f8dcd8; }
+  .shop-grid.balanced .shop-card:nth-child(3) .shop-card-img{ background: #fbeecd; }
+  .shop-grid.balanced .shop-card:nth-child(1){ background: #eaf4fb; }
+  .shop-grid.balanced .shop-card:nth-child(2){ background: #fcedeb; }
+  .shop-grid.balanced .shop-card:nth-child(3){ background: #fdf6e6; }
   .shop-grid.balanced .shop-card-img img{
     width:100%; height:100%;
     object-fit: contain;
@@ -976,19 +981,6 @@
     color: var(--muted);
     font-size: 1.05rem;
     margin: 0 0 32px;
-  }
-
-  /* ---------- Chris memorial card interaction ---------- */
-  .teaser-item.memorial{ cursor: pointer; }
-  @keyframes chris-shake{
-    0%, 100%{ transform: rotate(0deg); }
-    20%{ transform: rotate(-6deg); }
-    40%{ transform: rotate(6deg); }
-    60%{ transform: rotate(-4deg); }
-    80%{ transform: rotate(4deg); }
-  }
-  .teaser-item.memorial.shake .memorial-photo{
-    animation: chris-shake 0.5s ease;
   }
 
   /* ---------- print styles (mainly for the Press page) ---------- */

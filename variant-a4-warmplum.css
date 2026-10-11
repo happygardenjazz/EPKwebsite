@@ -1,0 +1,34 @@
+/* A4 — the layout you liked, with the clash treated rather than rerouted.
+   The plum is pushed warmer and more magenta so it separates from the blue by
+   hue instead of only by value, and a peach rule top and bottom stops the two
+   darks from ever meeting edge to edge. */
+:root{
+  --soil: #2e4a63;
+  --soil-2: #3a5a76;
+  --paper: #faf3e8;
+  --muted: rgba(250,243,232,0.80);
+  --line: rgba(250,243,232,0.20);
+  --line-strong: rgba(250,243,232,0.34);
+  --plum: #6b3566;
+  --amaranth: #76304a;
+}
+:root{ --nav-bg: #2e4a63; }
+
+.newrelease{
+  --nr-bg: #6b3566;
+  --nr-chip-fg: #4a2448;
+  border-top: 5px solid #ffc7a4;
+  border-bottom: 5px solid #ffc7a4;
+}
+
+#shows{ background: #76304a; }
+#video{ background: #22394d; }
+#support-us{ background: #ffc7a4; --critter-fill: var(--critter-dark); }
+#latest .section-title, #shows .section-title, #video .section-title{ color: #ffc7a4; }
+#music .section-title{ color: #f89b78; }
+#support-us .section-title{ color: #3f3341; }
+.latest-copy h3, .track-name{ color: #ffc7a4; }
+
+.teaser-item.release{ background: #ffc7a4; }
+.teaser-item.video{   background: #f89b78; }
+.teaser-item.news{    background: #a3bac3; }

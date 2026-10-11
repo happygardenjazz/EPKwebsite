@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="theme-color" content="#153935">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Join &amp; Shop — Happy Garden</title>
 <meta name="description" content="Join the Happy Garden mailing list and shop CDs and posters on Bandcamp.">
@@ -20,12 +21,19 @@
 <meta name="twitter:description" content="Join the mailing list and shop CDs and posters.">
 <meta name="twitter:image" content="https://happygardenband.com/images/support-hero.jpg">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="theme-bold.css">
+<link rel="stylesheet" href="font-bricolage.css">
+<link rel="stylesheet" href="variant-a4-warmplum.css">
+<link rel="stylesheet" href="colours-final.css">
+<link rel="stylesheet" href="green-trim.css">
+<link rel="stylesheet" href="title-poppins.css">
+<link rel="stylesheet" href="page-support.css">
+<link rel="stylesheet" href="polish.css">
 </head>
-<body>
+<body data-assets="images/">
 
 <div class="grain"></div>
 
@@ -69,13 +77,12 @@
 <div class="wrap">
   <div class="page-intro">
     <div class="page-intro-copy">
-      <span class="section-num">JOIN &amp; SHOP</span>
       <h1>Join the garden</h1>
       <p>Sign up for our community mailing list to get early gig announcements, behind the scenes bits, and sneak previews of our upcoming releases!</p>
     </div>
     <div class="page-intro-photo">
       <div class="frame">
-        <img src="images/support-benji.jpg" alt="Benji from Happy Garden laughing backstage">
+        <img src="images/support-benji.jpg" alt="Benji from Happy Garden laughing backstage" loading="lazy" decoding="async">
       </div>
     </div>
   </div>
@@ -87,7 +94,7 @@
   <section id="mailing-list" style="padding-top: 56px;">
     <div class="signup-layout">
       <div class="signup-side-image">
-        <img src="images/support-hands.jpg" alt="Close-up of linked hands, Happy Garden fans at a show">
+        <img src="images/support-hands.jpg" alt="Close-up of linked hands, Happy Garden fans at a show" loading="lazy" decoding="async">
       </div>
       <div class="signup-panel">
         <div class="signup-copy">
@@ -106,16 +113,14 @@
   <!-- SHOP -->
   <section id="shop">
     <div class="section-head">
-      <span class="section-num">SHOP</span>
       <h2 class="section-title">Merch</h2>
-      <div class="section-rule"></div>
     </div>
     <p class="section-sub">CDs and posters, available now on Bandcamp.</p>
 
     <div class="shop-grid balanced">
       <div class="shop-card">
         <div class="shop-card-img">
-          <img src="images/cd-cover.jpg" alt="Happy Garden CD front cover artwork">
+          <img src="images/cd-cover.jpg" alt="Happy Garden CD front cover artwork" loading="lazy" decoding="async">
         </div>
         <div class="shop-card-body">
           <h3 class="shop-title">"Happy Garden" CD</h3>
@@ -126,7 +131,7 @@
 
       <div class="shop-card poster">
         <div class="shop-card-img">
-          <img src="images/poster.jpg" alt="Happy Garden illustrated poster with tracklist">
+          <img src="images/poster.jpg" alt="Happy Garden illustrated poster with tracklist" loading="lazy" decoding="async">
         </div>
         <div class="shop-card-body">
           <h3 class="shop-title">Happy Garden Poster - Sky Blue</h3>
@@ -136,7 +141,7 @@
       </div>
       <div class="shop-card poster">
         <div class="shop-card-img">
-          <img src="images/poster2.png" alt="Happy Garden illustrated poster with tracklist">
+          <img src="images/poster2.png" alt="Happy Garden illustrated poster with tracklist" loading="lazy" decoding="async">
         </div>
         <div class="shop-card-body">
           <h3 class="shop-title">Happy Garden Poster - Autumn Red</h3>
@@ -150,33 +155,15 @@
 
 </main>
 
+<div class="pagefoot">
 <div class="wrap">
   <footer>
     <span>© 2026 Happy Garden</span>
     <a href="https://linktr.ee/happygardenband" target="_blank" rel="noopener">linktr.ee/happygardenband ↗</a>
   </footer>
 </div>
+</div>
 
-<script>
-  (function(){
-    var navToggle = document.getElementById('navToggle');
-    var navLinks = document.getElementById('navLinks');
-    if(navToggle && navLinks){
-      navToggle.addEventListener('click', function(){
-        var isOpen = navLinks.classList.toggle('open');
-        navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-      });
-      navLinks.querySelectorAll('a').forEach(function(a){
-        a.addEventListener('click', function(){
-          navLinks.classList.remove('open');
-          navToggle.setAttribute('aria-expanded', 'false');
-        });
-      });
-    }
-
-    console.log('%c🌿 Welcome to the garden\'s secret spot!', 'font-size:16px; font-weight:bold; color:#eca103;');
-    console.log('%cThanks for poking around under the hood. Come say hi at a show sometime.', 'font-size:12px; color:#1e2a32;');
-  })();
-</script>
+<script src="secret.js" defer></script>
 </body>
 </html>

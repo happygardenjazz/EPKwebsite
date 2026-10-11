@@ -1,0 +1,3 @@
+/* Elf Rave accent: lettering, date and button. */
+.newrelease{ --nr-accent: #fa8a68; --nr-chip-fg: #35100a; }
+.release-lettering{ content: url(images/elf-text-coral.png); }

@@ -1,0 +1,11 @@
+/* Bricolage Grotesque throughout — display and body. */
+:root{
+  --display: 'Bricolage Grotesque', sans-serif;
+  --display-alt: 'Bricolage Grotesque', sans-serif;
+  --body: 'Bricolage Grotesque', sans-serif;
+  --mono: 'Bricolage Grotesque', sans-serif;
+}
+/* At body sizes Bricolage wants slightly more line height than a neutral
+   grotesque, or the quirky shapes start to crowd. */
+body{ line-height: 1.58; }
+.teaser-desc, .release-blurb, .latest-copy p{ line-height: 1.6; }

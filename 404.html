@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="theme-color" content="#153935">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Page not found — Happy Garden</title>
 <meta name="robots" content="noindex">
@@ -10,12 +11,19 @@
 <link rel="icon" href="/images/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/theme-bold.css">
+<link rel="stylesheet" href="/font-bricolage.css">
+<link rel="stylesheet" href="/variant-a4-warmplum.css">
+<link rel="stylesheet" href="/colours-final.css">
+<link rel="stylesheet" href="/green-trim.css">
+<link rel="stylesheet" href="/title-poppins.css">
+<link rel="stylesheet" href="/page-404.css">
+<link rel="stylesheet" href="/polish.css">
 </head>
-<body>
+<body data-assets="/images/">
 
 <div class="grain"></div>
 
@@ -54,40 +62,22 @@
 
 <div class="wrap">
   <div class="notfound">
-    <img src="/images/critter-frog.png" alt="">
+    <img src="/images/critter-frog.png" alt="" loading="lazy" decoding="async">
     <h1>Looks like this page wandered off into the garden.</h1>
     <p>404 — we couldn't find what you were looking for. Maybe a critter moved it.</p>
     <a href="/index.html" class="cta-btn">Back to the garden ↗</a>
   </div>
 </div>
 
+<div class="pagefoot">
 <div class="wrap">
   <footer>
     <span>© 2026 Happy Garden</span>
     <a href="https://linktr.ee/happygardenband" target="_blank" rel="noopener">linktr.ee/happygardenband ↗</a>
   </footer>
 </div>
+</div>
 
-<script>
-  (function(){
-    var navToggle = document.getElementById('navToggle');
-    var navLinks = document.getElementById('navLinks');
-    if(navToggle && navLinks){
-      navToggle.addEventListener('click', function(){
-        var isOpen = navLinks.classList.toggle('open');
-        navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-      });
-      navLinks.querySelectorAll('a').forEach(function(a){
-        a.addEventListener('click', function(){
-          navLinks.classList.remove('open');
-          navToggle.setAttribute('aria-expanded', 'false');
-        });
-      });
-    }
-
-    console.log('%c🌿 Welcome to the garden\'s secret spot!', 'font-size:16px; font-weight:bold; color:#eca103;');
-    console.log('%cThanks for poking around under the hood. Come say hi at a show sometime.', 'font-size:12px; color:#1e2a32;');
-  })();
-</script>
+<script src="/secret.js" defer></script>
 </body>
 </html>

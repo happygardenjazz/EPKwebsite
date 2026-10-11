@@ -1,0 +1,24 @@
+/* Final palette.
+   plum · near-black · peach strip · maroon · blue · near-black · peach */
+.newrelease{ --nr-bg: #6b3566; --nr-chip-fg: #4a2448; }
+
+.gigpost{
+  background: var(--gig-bg, #141d26);
+  --post-accent: #ffc7a4;
+  --post-body: #dfe4e8;
+}
+.gigpost .post-kicker{ color: #141d26; background: var(--peach); }
+
+/* a bright line between the two darks, rather than a band of its own */
+.epstrip{
+  background: var(--peach);
+  color: #3f3341;
+}
+.epstrip .post-kicker{ color: var(--peach); background: #5e2439; }
+.epstrip-copy strong{ color: #5e2439; }
+.epstrip-critter{ filter: brightness(0) opacity(0.78); }
+
+#shows{ background: #76304a; }
+#music{ background: transparent; }
+
+#support-us{ background: #ffc7a4; }

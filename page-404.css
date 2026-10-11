@@ -1,0 +1,10 @@
+/* Not found — the critter is the whole page, so it keeps its black line art
+   on the page blue. */
+.notfound h1{
+  font-family: 'Poppins', sans-serif; font-weight: 800;
+  text-transform: uppercase; letter-spacing: -0.015em;
+  color: #eab634;
+}
+.notfound img{ filter: none; }
+.notfound .cta-btn{ background: #eab634; color: #1b4440; }
+.notfound .cta-btn:hover{ background: #faf3e8; color: #1b4440; }

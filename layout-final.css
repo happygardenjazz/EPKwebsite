@@ -105,3 +105,8 @@
   .g-drums{ grid-column: 2; grid-row: 2; }
   .g-flute{ grid-column: 1 / -1; grid-row: 3; height: clamp(170px, 42vw, 250px); }
 }
+
+/* ---------- ticket links under a show, and a second video ---------- */
+.upcoming-list .track-link{ display: table; margin-top: 8px; }
+.release-blurb a, .teaser-cap a{ color: inherit; text-underline-offset: 3px; }
+.video-frame-next{ margin-top: 56px; }

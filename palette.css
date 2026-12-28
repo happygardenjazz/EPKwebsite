@@ -1,0 +1,145 @@
+/* One green, yellow titles. Loaded last: it overrides the colours in the files above it. */
+:root{
+  --ground: #1d534a;
+  --title: #eab634;
+  --btn: #eab634;
+  --btn-ink: #1b4440;
+  --frame: #faf3e8;
+  --panel: rgba(0,0,0,0.18);
+  --paper: #faf3e8;
+  --muted: rgba(250,243,232,0.82);
+  --line: rgba(250,243,232,0.2);
+  --line-strong: rgba(250,243,232,0.34);
+  --soil: #1d534a;
+  --soil-2: rgba(0,0,0,0.18);
+  --marigold: #eab634;
+  --marigold-bright: #eab634;
+  --peach: #eab634;
+  --coral: #eab634;
+  --leaf-bright: #eab634;
+  --post-accent: #eab634;
+  --post-body: #faf3e8;
+  --nr-bg: #1d534a;
+  --nr-accent: #eab634;
+  --nr-text: #faf3e8;
+  --nr-body: #faf3e8;
+  --nr-chip-bg: #eab634;
+  --nr-chip-fg: #1b4440;
+  --nr-rule: rgba(250,243,232,0.2);
+  --nr-quiet: rgba(250,243,232,0.82);
+  --nav-bg: #1b4440;
+  --banner-fade: #1d534a;
+}
+.newrelease, .gigpost, #shows, #music, #video, #support-us, #bio, #stats, #photos, .booking, #mailing-list, #shop{
+  --ground: #1d534a;
+  --title: #eab634;
+  --btn: #eab634;
+  --btn-ink: #1b4440;
+  --frame: #faf3e8;
+  --panel: rgba(0,0,0,0.18);
+  --paper: #faf3e8;
+  --muted: rgba(250,243,232,0.82);
+  --line: rgba(250,243,232,0.2);
+  --line-strong: rgba(250,243,232,0.34);
+  --soil: #1d534a;
+  --soil-2: rgba(0,0,0,0.18);
+  --marigold: #eab634;
+  --marigold-bright: #eab634;
+  --peach: #eab634;
+  --coral: #eab634;
+  --leaf-bright: #eab634;
+  --post-accent: #eab634;
+  --post-body: #faf3e8;
+  --nr-bg: #1d534a;
+  --nr-accent: #eab634;
+  --nr-text: #faf3e8;
+  --nr-body: #faf3e8;
+  --nr-chip-bg: #eab634;
+  --nr-chip-fg: #1b4440;
+  --nr-rule: rgba(250,243,232,0.2);
+  --nr-quiet: rgba(250,243,232,0.82);
+}
+.nav, .pagefoot{
+  --ground: #1b4440;
+  --title: #eab634;
+  --btn: #eab634;
+  --btn-ink: #1b4440;
+  --frame: #faf3e8;
+  --panel: rgba(0,0,0,0.18);
+  --paper: #faf3e8;
+  --muted: rgba(250,243,232,0.82);
+  --line: rgba(250,243,232,0.2);
+  --line-strong: rgba(250,243,232,0.34);
+  --soil: #1b4440;
+  --soil-2: rgba(0,0,0,0.18);
+  --marigold: #eab634;
+  --marigold-bright: #eab634;
+  --peach: #eab634;
+  --coral: #eab634;
+  --leaf-bright: #eab634;
+  --post-accent: #eab634;
+  --post-body: #faf3e8;
+  --nr-bg: #1b4440;
+  --nr-accent: #eab634;
+  --nr-text: #faf3e8;
+  --nr-body: #faf3e8;
+  --nr-chip-bg: #eab634;
+  --nr-chip-fg: #1b4440;
+  --nr-rule: rgba(250,243,232,0.2);
+  --nr-quiet: rgba(250,243,232,0.82);
+}
+
+body{ background: var(--ground); color: var(--paper); }
+.nav{ background: var(--ground); }
+.nav, .pagefoot, .newrelease, .gigpost, #shows, #music, #video, #support-us,
+#bio, #stats, #photos, .booking, #mailing-list, #shop{
+  background: var(--ground);
+  color: var(--paper);
+}
+.site-banner{ background: var(--ground); }
+
+/* titles */
+#latest .section-title, #shows .section-title, #music .section-title,
+#video .section-title, #support-us .section-title, #bio .section-title,
+#stats .section-title, #photos .section-title, #shop .section-title,
+.post-title, .page-header h1, .page-intro-copy h1, .booking h2,
+#mailing-list .signup-copy h2, .notfound h1{ color: var(--title); }
+
+/* text */
+.release-blurb{ color: var(--paper) !important; }
+.up-name, .track-name, #shop .shop-title,
+#support-us .welcome-block p{ color: var(--paper); }
+.up-date, .ep-note strong, #stats .stat-num, #stats .stat-delta,
+#stats .tc-views, .booking .contact-label{ color: var(--title); }
+.ep-note p, #stats .reach-note, #stats .section-sub, #stats .bar-row-top,
+#stats .breakdown-title, #photos .section-sub, .tc-date, #shop .section-sub,
+#shop .shop-desc, .booking .contact-desc{ color: var(--muted); }
+#photos figcaption{ color: #ffffff; }
+#video .video-caption a, .booking-strip-inner a{ color: var(--paper); }
+
+/* buttons */
+.cta-btn, .newrelease .cta-btn, #support-us .cta-btn, .booking .cta-btn,
+.notfound .cta-btn{ background: var(--btn); color: var(--btn-ink); }
+.cta-btn:hover, .newrelease .cta-btn:hover, #support-us .cta-btn:hover,
+.booking .cta-btn:hover, .notfound .cta-btn:hover{ background: var(--paper); color: var(--ground); }
+.booking .cta-btn-alt{ background: transparent; color: var(--title); box-shadow: inset 0 0 0 2px var(--title); }
+.booking .cta-btn-alt:hover{ background: var(--title); color: var(--ground); }
+#shop .shop-buy{ color: var(--title); }
+#shop .shop-buy:hover{ color: var(--btn-ink); }
+
+/* panels, frames and lines */
+.ep-note{ background: var(--panel); box-shadow: none; }
+#stats .stat-card, #stats .tc-item, .booking .contact-card, #shop .shop-card,
+#mailing-list .signup-panel{ background: var(--panel); }
+#mailing-list .signup-panel, .booking .contact-grid, .video-frame{ border-color: var(--line); }
+#stats .stats-top, .booking .contact-grid{ background: transparent; }
+#stats .bar-track{ background: var(--panel); }
+#stats .bar-fill{ background: var(--title); }
+.teaser-frame{ background: var(--panel); }
+.shop-grid.balanced .shop-card:nth-child(n) .shop-card-img{ background: var(--panel); }
+.shows-photo img, .frame{ border-color: var(--frame) !important; }
+::selection{ background: var(--btn); color: var(--btn-ink); }
+:focus-visible{ outline-color: var(--title); }
+.release-lettering{
+  content: url(images/elf-text-yellow.png);
+}

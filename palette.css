@@ -1,0 +1,151 @@
+/* Colours for the whole site: warm off-white and pink sections, yellow titles on
+   the off-white. The two blues are sampled from the Croc lettering.
+   All text is bold Poppins, matching the line under the Croc lettering.
+   Loaded last: it overrides the colours and fonts in the files above it. */
+:root{
+  --display: 'Poppins', sans-serif;
+  --display-alt: 'Poppins', sans-serif;
+  --body: 'Poppins', sans-serif;
+  --mono: 'Poppins', sans-serif;
+  --ground: #faf6ef;
+  --title: #eab634;
+  --small: #1f6c9d;
+  --btn: #eab634;
+  --btn-ink: #0b497d;
+  --frame: #ffffff;
+  --panel: rgba(248,189,179,0.35);
+  --paper: #1f6c9d;
+  --muted: #1f6c9d;
+  --line: rgba(11,73,125,0.2);
+  --line-strong: rgba(11,73,125,0.34);
+  --soil: #faf6ef;
+  --soil-2: rgba(248,189,179,0.35);
+  --marigold: #eab634;
+  --marigold-bright: #1f6c9d;
+  --peach: #1f6c9d;
+  --coral: #1f6c9d;
+  --leaf-bright: #1f6c9d;
+  --post-accent: #eab634;
+  --post-body: #1f6c9d;
+  --nav-bg: #faf6ef;
+  --banner-fade: #faf6ef;
+}
+.crocpost, #music, #support-us, #stats, .booking, #shop{
+  --ground: #f8bdb3;
+  --title: #1f6c9d;
+  --small: #0b497d;
+  --btn: #1f6c9d;
+  --btn-ink: #faf6ef;
+  --frame: #faf6ef;
+  --panel: rgba(11,73,125,0.08);
+  --paper: #0b497d;
+  --muted: rgba(11,73,125,0.98);
+  --line: rgba(11,73,125,0.2);
+  --line-strong: rgba(11,73,125,0.34);
+  --soil: #f8bdb3;
+  --soil-2: rgba(11,73,125,0.08);
+  --marigold: #1f6c9d;
+  --marigold-bright: #0b497d;
+  --peach: #0b497d;
+  --coral: #0b497d;
+  --leaf-bright: #0b497d;
+  --post-accent: #1f6c9d;
+  --post-body: #0b497d;
+}
+#shows, #video, #bio, #photos, #mailing-list, .nav, .pagefoot{
+  --ground: #faf6ef;
+  --title: #eab634;
+  --small: #1f6c9d;
+  --btn: #eab634;
+  --btn-ink: #0b497d;
+  --frame: #ffffff;
+  --panel: rgba(248,189,179,0.35);
+  --paper: #1f6c9d;
+  --muted: #1f6c9d;
+  --line: rgba(11,73,125,0.2);
+  --line-strong: rgba(11,73,125,0.34);
+  --soil: #faf6ef;
+  --soil-2: rgba(248,189,179,0.35);
+  --marigold: #eab634;
+  --marigold-bright: #1f6c9d;
+  --peach: #1f6c9d;
+  --coral: #1f6c9d;
+  --leaf-bright: #1f6c9d;
+  --post-accent: #eab634;
+  --post-body: #1f6c9d;
+}
+
+body{ background: var(--ground); color: var(--paper); }
+.nav{ background: var(--ground); }
+.nav, .pagefoot, .crocpost, #shows, #music, #video, #support-us,
+#bio, #stats, #photos, .booking, #mailing-list, #shop{
+  background: var(--ground);
+  color: var(--paper);
+}
+.site-banner{ background: var(--ground); }
+
+/* Music gets its own full-width band, with the elves along the bottom of it */
+#music{
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding-left: calc(50vw - 50%);
+  padding-right: calc(50vw - 50%);
+}
+#music{ padding-bottom: 190px; }
+@media (max-width: 860px){ #music{ padding-bottom: 136px; } }
+#music .critter{ --cgut: max(32px, calc((100vw - 1180px) / 2 + 32px)); }
+
+/* titles */
+#latest .section-title, #shows .section-title, #music .section-title,
+#video .section-title, #support-us .section-title, #bio .section-title,
+#stats .section-title, #photos .section-title, #shop .section-title,
+.post-title, .page-header h1, .page-intro-copy h1, .booking h2,
+#mailing-list .signup-copy h2, .notfound h1{ color: var(--title); }
+
+/* text */
+/* On pink the lighter blue is only for larger text; small text there stays in
+   the darker one so it can be read. */
+.up-name, .track-name, #shop .shop-title,
+#support-us .welcome-block p{ color: #1f6c9d; }
+#stats .stat-num{ color: var(--title); }
+#stats .tc-views{ color: var(--small); }
+.up-date, #stats .stat-delta, .booking .contact-label{ color: var(--small); }
+#stats .reach-note, #stats .section-sub, #stats .bar-row-top,
+#stats .breakdown-title, #photos .section-sub, .tc-date, #shop .section-sub,
+#shop .shop-desc, .booking .contact-desc{ color: var(--muted); }
+#photos figcaption{ color: #ffffff; }
+#video .video-caption a, .booking-strip-inner a{ color: var(--paper); }
+
+/* weights: 800 for names and short lines, 600 for longer reading */
+body{ line-height: 1.58; }
+body, .post-copy, .bio-text p, .lede, .fact dd{ font-weight: 600; }
+.up-name, .track-name, .video-caption span, .stat-num, .contact-label,
+#support-us .welcome-block p, #shop .shop-title,
+.footer-signup-copy strong{ font-weight: 800; letter-spacing: -0.02em; }
+.nav a, .up-date, .up-date span, .track-link, .breakdown-title,
+.video-caption a, .booking-strip-inner, .stat-label, .cta-btn, .shop-buy{ font-weight: 700; }
+#support-us .welcome-block p{ font-size: 1.35rem; line-height: 1.3; }
+#shop .shop-title{ font-size: 1.2rem; line-height: 1.2; }
+#shop .shop-desc{ margin-bottom: 18px; }
+
+/* buttons */
+.cta-btn, #support-us .cta-btn, .booking .cta-btn,
+.notfound .cta-btn{ background: var(--btn); color: var(--btn-ink); }
+.cta-btn:hover, #support-us .cta-btn:hover,
+.booking .cta-btn:hover, .notfound .cta-btn:hover{ background: var(--paper); color: var(--ground); }
+.booking .cta-btn-alt{ background: transparent; color: var(--small); box-shadow: inset 0 0 0 2px var(--title); }
+.booking .cta-btn-alt:hover{ background: var(--title); color: var(--ground); }
+#shop .shop-buy{ color: var(--small); }
+#shop .shop-buy:hover{ color: var(--btn-ink); }
+
+/* panels, frames and lines */
+#stats .stat-card, #stats .tc-item, .booking .contact-card, #shop .shop-card,
+#mailing-list .signup-panel{ background: var(--panel); }
+#mailing-list .signup-panel, .booking .contact-grid, .video-frame{ border-color: var(--line); }
+#stats .stats-top, .booking .contact-grid{ background: transparent; }
+#stats .bar-track{ background: var(--panel); }
+#stats .bar-fill{ background: var(--title); }
+.shop-grid.balanced .shop-card:nth-child(n) .shop-card-img{ background: var(--panel); }
+.shows-photo img, .frame{ border-color: var(--frame) !important; }
+::selection{ background: var(--btn); color: var(--btn-ink); }
+:focus-visible{ outline-color: var(--title); }

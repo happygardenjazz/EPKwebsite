@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="theme-color" content="#153935">
+<meta name="theme-color" content="#faf6ef">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Happy Garden</title>
 <meta name="description" content="Happy Garden - a London sextet blending jazz, afrobeat, jungle and rock. Music, videos, upcoming shows and more.">
@@ -23,21 +23,18 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="theme-bold.css">
-<link rel="stylesheet" href="font-bricolage.css">
 <link rel="stylesheet" href="variant-a4-warmplum.css">
 <link rel="stylesheet" href="posts-base.css">
 <link rel="stylesheet" href="layout-final.css">
 <link rel="stylesheet" href="colours-final.css">
-<link rel="stylesheet" href="elf-teal.css">
 <link rel="stylesheet" href="green-trim.css">
 <link rel="stylesheet" href="title-poppins.css">
-<link rel="stylesheet" href="accent-coral.css">
 <link rel="stylesheet" href="polish.css">
+<link rel="stylesheet" href="palette.css">
 </head>
 <body data-assets="images/">
 
@@ -88,73 +85,18 @@
 
   <!-- LATEST & COMING SOON -->
   <section id="latest">
-    <div class="newrelease">
-      <div class="release-art">
-        <img src="images/elf-rave.jpg" alt="Elf Rave single artwork: an elf DJ playing records to a crowd of dancing elves in a moonlit forest clearing" loading="lazy" decoding="async">
-      </div>
-      <div class="release-copy">
-        <h3 class="release-title"><img class="release-lettering" src="images/elf-text-peach.png" alt="Elf Rave" loading="lazy" decoding="async"></h3>
-        <p class="release-date"><strong>Out now</strong> &nbsp;·&nbsp; <span data-until="2027-01-06T12:00:00Z">next up: <a href="#video">Croc, 6 January</a></span><template data-from="2027-01-06T12:00:00Z"><a href="#video">Croc</a> is out now too</template></p>
-        <p class="release-blurb">Our single "Elf Rave" is out now on streaming platforms and <a href="https://happygardenjazz.bandcamp.com/track/elf-rave" target="_blank" rel="noopener">Bandcamp</a>, and you can watch the live video below. Thank you for all the love. We hope you enjoy dancing to it very much. Huge thanks to Freya McArthur for the incredible artwork she made for us.</p>
-        <a class="cta-btn" href="https://open.spotify.com/album/6fvDrC3RjPfgXycYLX8l0X" target="_blank" rel="noopener">Listen on Spotify &#8599;</a>
-      </div>
-      <div class="release-teaser">
-        <div class="teaser-frame">
-          <iframe src="https://www.youtube-nocookie.com/embed/6vjJyUrJXcM"
-                  title="Elf Rave teaser"
-                  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  referrerpolicy="strict-origin-when-cross-origin"
-                  allowfullscreen loading="lazy"></iframe>
-        </div>
-        <p class="teaser-cap"><a href="#video">Watch the full live video</a></p>
-      </div>
-      <div class="release-dancers" aria-hidden="true">
-        <img src="images/elf-balet.png" alt="" loading="lazy" decoding="async">
-        <img src="images/elf-gandalf.png" alt="" loading="lazy" decoding="async">
-        <img src="images/elf-kick.png" alt="" loading="lazy" decoding="async">
-        <img src="images/elf-polite.png" alt="" loading="lazy" decoding="async">
-        <img src="images/elf-duo.png" alt="" loading="lazy" decoding="async">
-        <img src="images/elf-balet.png" alt="" loading="lazy" decoding="async">
-        <img src="images/elf-gandalf.png" alt="" loading="lazy" decoding="async">
-        <img src="images/elf-kick.png" alt="" loading="lazy" decoding="async">
-        <img src="images/elf-polite.png" alt="" loading="lazy" decoding="async">
-        <img src="images/elf-duo.png" alt="" loading="lazy" decoding="async">
-        <img src="images/elf-balet.png" alt="" loading="lazy" decoding="async">
-        <img src="images/elf-gandalf.png" alt="" loading="lazy" decoding="async">
-        <img src="images/elf-kick.png" alt="" loading="lazy" decoding="async">
-        <img src="images/elf-polite.png" alt="" loading="lazy" decoding="async">
-        <img src="images/elf-duo.png" alt="" loading="lazy" decoding="async">
-      </div>
-    </div>
-
     <div class="postfeed">
 
-      <!-- ROBOT SWING -->
-      <article class="post gigpost">
-        <div class="post-head">
-          <div class="post-head-title">
-            <h3 class="post-title">Happy Garden <span class="x">&times;</span>&nbsp;Robot&nbsp;Swing</h3>
-            <!-- Optional: venue and date, e.g.
-                 <p class="post-meta">The Lower Third &#183; 12 September</p> -->
-          </div>
-          <div class="post-head-copy">
-            <p class="post-copy">Here are some photos from our most recent gig at The Grace in London, with the absolutely amazing Robot Swing. We feel so privileged to have played and hung out with these insanely cool people.</p>
-            <p class="post-copy">Thank you to everyone who came to support. We had the best time.</p>
-          </div>
+      <!-- CROC: our own preview clip. The sentence changes at the premiere,
+           midday on 6 January 2027. See croc-premiere.js. -->
+      <article class="post crocpost">
+        <div class="croc-intro">
+          <h2 class="croc-title"><img src="images/croc-lettering.webp" width="677" height="520" alt="Croc" decoding="async"></h2>
+          <p class="croc-line" data-until="2027-01-06T12:00:00Z">Watch out for our new single, 6 January!</p>
+          <template data-from="2027-01-06T12:00:00Z"><p class="croc-line">Our new single is out now, go give it a listen!</p></template>
         </div>
-        <div class="gig-gallery">
-          <figure class="g-hero">
-            <img src="images/gig-robotswing-crowd.jpg" alt="Both bands and the whole crowd piled together on stage for a group photo under the mirrorball" loading="lazy" decoding="async">
-          </figure>
-          <figure class="g-keys">
-            <img src="images/gig-robotswing-keys.jpg" alt="Keys player lit from above in black and white, head turned to the side" loading="lazy" decoding="async">
-          </figure>
-          <figure class="g-drums">
-            <img src="images/gig-robotswing-drums.jpg" alt="Drummer mid-phrase behind the kit in black and white" loading="lazy" decoding="async">
-          </figure>
-          <figure class="g-flute">
-            <img src="images/gig-robotswing-flute.jpg" alt="Flute solo under the stage lights in black and white, saxophone still hanging from its strap" loading="lazy" decoding="async">
-          </figure>
+        <div class="video-frame">
+          <video src="video/croc-preview.mp4" poster="images/croc-preview-still.jpg" controls playsinline preload="none" aria-label="Croc preview clip"></video>
         </div>
       </article>
     </div>
@@ -220,10 +162,6 @@
             <span class="up-name">Rivers and Reptiles <span style="color:var(--muted); font-weight:400; font-size:0.9rem;">(EP)</span></span>
           </li>
         </ul>
-        <aside class="ep-note">
-          <img class="ep-note-critter" src="images/critter-frog.png" alt="" loading="lazy" decoding="async">
-          <p><strong>Rivers and Reptiles</strong> is recorded and in the works. We have had so much fun putting this one together, and we cannot wait to share it with you very soon.</p>
-        </aside>
       </div>
     </div>
   </section>
@@ -277,6 +215,23 @@
         </div>
       </div>
     </div>
+    <div class="release-dancers" aria-hidden="true">
+      <img src="images/elf-balet.png" alt="" loading="lazy" decoding="async">
+      <img src="images/elf-gandalf.png" alt="" loading="lazy" decoding="async">
+      <img src="images/elf-kick.png" alt="" loading="lazy" decoding="async">
+      <img src="images/elf-polite.png" alt="" loading="lazy" decoding="async">
+      <img src="images/elf-duo.png" alt="" loading="lazy" decoding="async">
+      <img src="images/elf-balet.png" alt="" loading="lazy" decoding="async">
+      <img src="images/elf-gandalf.png" alt="" loading="lazy" decoding="async">
+      <img src="images/elf-kick.png" alt="" loading="lazy" decoding="async">
+      <img src="images/elf-polite.png" alt="" loading="lazy" decoding="async">
+      <img src="images/elf-duo.png" alt="" loading="lazy" decoding="async">
+      <img src="images/elf-balet.png" alt="" loading="lazy" decoding="async">
+      <img src="images/elf-gandalf.png" alt="" loading="lazy" decoding="async">
+      <img src="images/elf-kick.png" alt="" loading="lazy" decoding="async">
+      <img src="images/elf-polite.png" alt="" loading="lazy" decoding="async">
+      <img src="images/elf-duo.png" alt="" loading="lazy" decoding="async">
+    </div>
   </section>
 
   <!-- VIDEO -->
@@ -286,15 +241,15 @@
       <h2 class="section-title">Video</h2>
       <div class="section-rule"></div>
     </div>
-    <!-- Croc: our own preview clip until the YouTube premiere at midday on
-         6 January 2027, then the full video. See croc-premiere.js. -->
+    <!-- Croc: a link to the YouTube premiere until midday on 6 January 2027,
+         then the full video. See croc-premiere.js. -->
     <div data-until="2027-01-06T12:00:00Z">
-      <div class="video-frame">
-        <video src="video/croc-preview.mp4" poster="images/croc-thumbnail.jpg" controls playsinline preload="none" aria-label="Croc preview clip"></video>
-      </div>
+      <a class="video-frame premiere-link" href="https://www.youtube.com/watch?v=leRCMNXYgHg" target="_blank" rel="noopener">
+        <img src="images/croc-premiere.jpg" alt="Watch the Croc premiere on YouTube" loading="lazy" decoding="async">
+      </a>
       <div class="video-caption">
-        <span style="font-family: var(--display); font-size:1.1rem;">Croc preview: full video premieres 6 January, 12pm</span>
-        <a href="https://www.youtube.com/watch?v=leRCMNXYgHg" target="_blank" rel="noopener">Set a reminder on YouTube ↗</a>
+        <span style="font-family: var(--display); font-size:1.1rem;">Croc: full video premieres 6 January, 12pm</span>
+        <a href="https://www.youtube.com/watch?v=leRCMNXYgHg" target="_blank" rel="noopener">Watch the premiere on YouTube ↗</a>
       </div>
     </div>
     <template data-from="2027-01-06T12:00:00Z">

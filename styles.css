@@ -596,6 +596,7 @@
 
   /* ---------- decorative critters (home page) ---------- */
   html, body{ overflow-x: hidden; }
+  body{ overflow-x: clip; } /* hidden would stop the top bar sticking */
 
   .critter{
     display:none;

@@ -108,5 +108,6 @@
 
 /* ---------- ticket links under a show, and a second video ---------- */
 .upcoming-list .track-link{ display: table; margin-top: 8px; }
-.release-blurb a, .teaser-cap a{ color: inherit; text-underline-offset: 3px; }
+.release-date a, .release-blurb a, .teaser-cap a{ color: inherit; text-underline-offset: 3px; }
 .video-frame-next{ margin-top: 56px; }
+.video-frame video{ position: absolute; inset: 0; width: 100%; height: 100%; background: #000; }

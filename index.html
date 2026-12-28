@@ -94,7 +94,7 @@
       </div>
       <div class="release-copy">
         <h3 class="release-title"><img class="release-lettering" src="images/elf-text-peach.png" alt="Elf Rave" loading="lazy" decoding="async"></h3>
-        <p class="release-date"><strong>Out now</strong> &nbsp;·&nbsp; next up: Croc, 6 January</p>
+        <p class="release-date"><strong>Out now</strong> &nbsp;·&nbsp; <span data-until="2027-01-06T12:00:00Z">next up: <a href="#video">Croc, 6 January</a></span><template data-from="2027-01-06T12:00:00Z"><a href="#video">Croc</a> is out now too</template></p>
         <p class="release-blurb">Our single "Elf Rave" is out now on streaming platforms and <a href="https://happygardenjazz.bandcamp.com/track/elf-rave" target="_blank" rel="noopener">Bandcamp</a>, and you can watch the live video below. Thank you for all the love. We hope you enjoy dancing to it very much. Huge thanks to Freya McArthur for the incredible artwork she made for us.</p>
         <a class="cta-btn" href="https://open.spotify.com/album/6fvDrC3RjPfgXycYLX8l0X" target="_blank" rel="noopener">Listen on Spotify &#8599;</a>
       </div>
@@ -194,7 +194,7 @@
             <span class="up-date">5 March</span>
           </li>
           <li>
-            <span class="up-name">Queens Head</span>
+            <span class="up-name">Queens Head, Camden</span>
             <span class="up-date">11 March</span>
           </li>
         </ul>
@@ -207,7 +207,7 @@
         <ul class="upcoming-list">
           <li>
             <span class="up-name">Croc <span style="color:var(--muted); font-weight:400; font-size:0.9rem;">(Single)</span></span>
-            <span class="up-date">6 January</span>
+            <span class="up-date"><span data-until="2027-01-06T12:00:00Z">6 January</span><template data-from="2027-01-06T12:00:00Z">Out now</template></span>
           </li>
           <li>
             <span class="up-name">Elf Rave <span style="color:var(--muted); font-weight:400; font-size:0.9rem;">(Single)</span></span>
@@ -286,7 +286,26 @@
       <h2 class="section-title">Video</h2>
       <div class="section-rule"></div>
     </div>
-    <div class="video-frame">
+    <!-- Croc: our own preview clip until the YouTube premiere at midday on
+         6 January 2027, then the full video. See croc-premiere.js. -->
+    <div data-until="2027-01-06T12:00:00Z">
+      <div class="video-frame">
+        <video src="video/croc-preview.mp4" poster="images/croc-preview-poster.jpg" controls playsinline preload="none" aria-label="Croc preview clip"></video>
+      </div>
+      <div class="video-caption">
+        <span style="font-family: var(--display); font-size:1.1rem;">Croc preview: full video premieres 6 January, 12pm</span>
+        <a href="https://www.youtube.com/watch?v=leRCMNXYgHg" target="_blank" rel="noopener">Set a reminder on YouTube ↗</a>
+      </div>
+    </div>
+    <template data-from="2027-01-06T12:00:00Z">
+      <div class="video-frame">
+        <iframe src="https://www.youtube-nocookie.com/embed/leRCMNXYgHg" title="Happy Garden: Croc (Live at B12)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <div class="video-caption">
+        <span style="font-family: var(--display); font-size:1.1rem;">Croc: Live at B12</span>
+      </div>
+    </template>
+    <div class="video-frame video-frame-next">
       <iframe src="https://www.youtube-nocookie.com/embed/OizZ_r-wPo4" title="Happy Garden: Elf Rave (Live at Unwound Studios)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
     <div class="video-caption">
@@ -361,6 +380,7 @@
 </div>
 </div>
 
+<script src="croc-premiere.js" defer></script>
 <script src="secret.js" defer></script>
 </body>
 </html>

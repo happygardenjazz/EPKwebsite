@@ -1,73 +1,73 @@
 /* Colours for the whole site: warm off-white and pink sections, yellow titles on
-   the off-white, navy everywhere else. Loaded last: it overrides the colours in
-   the files above it. */
+   the off-white. The two blues are sampled from the Croc lettering.
+   Loaded last: it overrides the colours in the files above it. */
 :root{
   --ground: #faf6ef;
   --title: #eab634;
-  --small: #123c5e;
+  --small: #0b497d;
   --btn: #eab634;
-  --btn-ink: #123c5e;
+  --btn-ink: #0b497d;
   --frame: #ffffff;
   --panel: rgba(248,189,179,0.35);
-  --paper: #123c5e;
-  --muted: rgba(18,60,94,0.82);
-  --line: rgba(18,60,94,0.2);
-  --line-strong: rgba(18,60,94,0.34);
+  --paper: #0b497d;
+  --muted: rgba(11,73,125,0.82);
+  --line: rgba(11,73,125,0.2);
+  --line-strong: rgba(11,73,125,0.34);
   --soil: #faf6ef;
   --soil-2: rgba(248,189,179,0.35);
   --marigold: #eab634;
-  --marigold-bright: #123c5e;
-  --peach: #123c5e;
-  --coral: #123c5e;
-  --leaf-bright: #123c5e;
+  --marigold-bright: #0b497d;
+  --peach: #0b497d;
+  --coral: #0b497d;
+  --leaf-bright: #0b497d;
   --post-accent: #eab634;
-  --post-body: #123c5e;
+  --post-body: #0b497d;
   --nav-bg: #faf6ef;
   --banner-fade: #faf6ef;
 }
 .crocpost, #music, #support-us, #stats, .booking, #shop{
   --ground: #f8bdb3;
-  --title: #123c5e;
-  --small: #123c5e;
-  --btn: #123c5e;
+  --title: #1f6c9d;
+  --small: #0b497d;
+  --btn: #1f6c9d;
   --btn-ink: #faf6ef;
   --frame: #faf6ef;
-  --panel: rgba(18,60,94,0.08);
-  --paper: #123c5e;
-  --muted: rgba(18,60,94,0.9);
-  --line: rgba(18,60,94,0.2);
-  --line-strong: rgba(18,60,94,0.34);
+  --panel: rgba(11,73,125,0.08);
+  --paper: #0b497d;
+  --muted: rgba(11,73,125,0.98);
+  --line: rgba(11,73,125,0.2);
+  --line-strong: rgba(11,73,125,0.34);
   --soil: #f8bdb3;
-  --soil-2: rgba(18,60,94,0.08);
-  --marigold: #123c5e;
-  --marigold-bright: #123c5e;
-  --peach: #123c5e;
-  --coral: #123c5e;
-  --leaf-bright: #123c5e;
-  --post-accent: #123c5e;
-  --post-body: #123c5e;
+  --soil-2: rgba(11,73,125,0.08);
+  --marigold: #1f6c9d;
+  --marigold-bright: #0b497d;
+  --peach: #0b497d;
+  --coral: #0b497d;
+  --leaf-bright: #0b497d;
+  --post-accent: #1f6c9d;
+  --post-body: #0b497d;
 }
 #shows, #video, #bio, #photos, #mailing-list, .nav, .pagefoot{
   --ground: #faf6ef;
   --title: #eab634;
-  --small: #123c5e;
+  --small: #0b497d;
   --btn: #eab634;
-  --btn-ink: #123c5e;
+  --btn-ink: #0b497d;
   --frame: #ffffff;
   --panel: rgba(248,189,179,0.35);
-  --paper: #123c5e;
-  --muted: rgba(18,60,94,0.82);
-  --line: rgba(18,60,94,0.2);
-  --line-strong: rgba(18,60,94,0.34);
+  --paper: #0b497d;
+  --muted: rgba(11,73,125,0.82);
+  --line: rgba(11,73,125,0.2);
+  --line-strong: rgba(11,73,125,0.34);
   --soil: #faf6ef;
   --soil-2: rgba(248,189,179,0.35);
   --marigold: #eab634;
-  --marigold-bright: #123c5e;
-  --peach: #123c5e;
-  --coral: #123c5e;
-  --leaf-bright: #123c5e;
+  --marigold-bright: #0b497d;
+  --peach: #0b497d;
+  --coral: #0b497d;
+  --leaf-bright: #0b497d;
   --post-accent: #eab634;
-  --post-body: #123c5e;
+  --post-body: #0b497d;
 }
 
 body{ background: var(--ground); color: var(--paper); }
@@ -100,7 +100,8 @@ body{ background: var(--ground); color: var(--paper); }
 /* text */
 .up-name, .track-name, #shop .shop-title,
 #support-us .welcome-block p{ color: var(--paper); }
-#stats .stat-num, #stats .tc-views{ color: var(--title); }
+#stats .stat-num{ color: var(--title); }
+#stats .tc-views{ color: var(--small); }
 .up-date, #stats .stat-delta, .booking .contact-label{ color: var(--small); }
 #stats .reach-note, #stats .section-sub, #stats .bar-row-top,
 #stats .breakdown-title, #photos .section-sub, .tc-date, #shop .section-sub,
@@ -113,9 +114,9 @@ body{ background: var(--ground); color: var(--paper); }
 .notfound .cta-btn{ background: var(--btn); color: var(--btn-ink); }
 .cta-btn:hover, #support-us .cta-btn:hover,
 .booking .cta-btn:hover, .notfound .cta-btn:hover{ background: var(--paper); color: var(--ground); }
-.booking .cta-btn-alt{ background: transparent; color: var(--title); box-shadow: inset 0 0 0 2px var(--title); }
+.booking .cta-btn-alt{ background: transparent; color: var(--small); box-shadow: inset 0 0 0 2px var(--title); }
 .booking .cta-btn-alt:hover{ background: var(--title); color: var(--ground); }
-#shop .shop-buy{ color: var(--title); }
+#shop .shop-buy{ color: var(--small); }
 #shop .shop-buy:hover{ color: var(--btn-ink); }
 
 /* panels, frames and lines */

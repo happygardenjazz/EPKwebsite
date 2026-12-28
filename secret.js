@@ -16,18 +16,6 @@
     });
   }
 
-  /* touch screens: tuck the top bar away while scrolling down (nav-reveal.css) */
-  var nav = document.querySelector('.nav'), last = window.scrollY;
-  if(nav){
-    window.addEventListener('scroll', function(){
-      var y = Math.max(0, window.scrollY);
-      if(Math.abs(y - last) < 8) return;
-      var menuOpen = links && links.classList.contains('open');
-      nav.classList.toggle('away', y > last && y > 80 && !menuOpen);
-      last = y;
-    }, { passive: true });
-  }
-
   /* reveal the redacted bits on tap as well as hover */
   document.querySelectorAll('.redact').forEach(function(b){
     b.addEventListener('click', function(){ b.classList.toggle('shown'); });

@@ -25,7 +25,7 @@
   --nav-bg: #faf6ef;
   --banner-fade: #faf6ef;
 }
-.gigpost, #music, #support-us, #stats, .booking, #shop{
+.crocpost, #music, #support-us, #stats, .booking, #shop{
   --ground: #f8bdb3;
   --title: #123c5e;
   --small: #123c5e;
@@ -72,7 +72,7 @@
 
 body{ background: var(--ground); color: var(--paper); }
 .nav{ background: var(--ground); }
-.nav, .pagefoot, .gigpost, #shows, #music, #video, #support-us,
+.nav, .pagefoot, .crocpost, #shows, #music, #video, #support-us,
 #bio, #stats, #photos, .booking, #mailing-list, #shop{
   background: var(--ground);
   color: var(--paper);
@@ -101,8 +101,8 @@ body{ background: var(--ground); color: var(--paper); }
 .up-name, .track-name, #shop .shop-title,
 #support-us .welcome-block p{ color: var(--paper); }
 #stats .stat-num, #stats .tc-views{ color: var(--title); }
-.up-date, .ep-note strong, #stats .stat-delta, .booking .contact-label{ color: var(--small); }
-.ep-note p, #stats .reach-note, #stats .section-sub, #stats .bar-row-top,
+.up-date, #stats .stat-delta, .booking .contact-label{ color: var(--small); }
+#stats .reach-note, #stats .section-sub, #stats .bar-row-top,
 #stats .breakdown-title, #photos .section-sub, .tc-date, #shop .section-sub,
 #shop .shop-desc, .booking .contact-desc{ color: var(--muted); }
 #photos figcaption{ color: #ffffff; }
@@ -119,7 +119,6 @@ body{ background: var(--ground); color: var(--paper); }
 #shop .shop-buy:hover{ color: var(--btn-ink); }
 
 /* panels, frames and lines */
-.ep-note{ background: var(--panel); box-shadow: none; }
 #stats .stat-card, #stats .tc-item, .booking .contact-card, #shop .shop-card,
 #mailing-list .signup-panel{ background: var(--panel); }
 #mailing-list .signup-panel, .booking .contact-grid, .video-frame{ border-color: var(--line); }

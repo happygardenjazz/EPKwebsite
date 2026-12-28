@@ -1,27 +1,32 @@
 /* Colours for the whole site: warm off-white and pink sections, yellow titles on
    the off-white. The two blues are sampled from the Croc lettering.
-   Loaded last: it overrides the colours in the files above it. */
+   All text is bold Poppins, matching the line under the Croc lettering.
+   Loaded last: it overrides the colours and fonts in the files above it. */
 :root{
+  --display: 'Poppins', sans-serif;
+  --display-alt: 'Poppins', sans-serif;
+  --body: 'Poppins', sans-serif;
+  --mono: 'Poppins', sans-serif;
   --ground: #faf6ef;
   --title: #eab634;
-  --small: #0b497d;
+  --small: #1f6c9d;
   --btn: #eab634;
   --btn-ink: #0b497d;
   --frame: #ffffff;
   --panel: rgba(248,189,179,0.35);
-  --paper: #0b497d;
-  --muted: rgba(11,73,125,0.82);
+  --paper: #1f6c9d;
+  --muted: #1f6c9d;
   --line: rgba(11,73,125,0.2);
   --line-strong: rgba(11,73,125,0.34);
   --soil: #faf6ef;
   --soil-2: rgba(248,189,179,0.35);
   --marigold: #eab634;
-  --marigold-bright: #0b497d;
-  --peach: #0b497d;
-  --coral: #0b497d;
-  --leaf-bright: #0b497d;
+  --marigold-bright: #1f6c9d;
+  --peach: #1f6c9d;
+  --coral: #1f6c9d;
+  --leaf-bright: #1f6c9d;
   --post-accent: #eab634;
-  --post-body: #0b497d;
+  --post-body: #1f6c9d;
   --nav-bg: #faf6ef;
   --banner-fade: #faf6ef;
 }
@@ -50,24 +55,24 @@
 #shows, #video, #bio, #photos, #mailing-list, .nav, .pagefoot{
   --ground: #faf6ef;
   --title: #eab634;
-  --small: #0b497d;
+  --small: #1f6c9d;
   --btn: #eab634;
   --btn-ink: #0b497d;
   --frame: #ffffff;
   --panel: rgba(248,189,179,0.35);
-  --paper: #0b497d;
-  --muted: rgba(11,73,125,0.82);
+  --paper: #1f6c9d;
+  --muted: #1f6c9d;
   --line: rgba(11,73,125,0.2);
   --line-strong: rgba(11,73,125,0.34);
   --soil: #faf6ef;
   --soil-2: rgba(248,189,179,0.35);
   --marigold: #eab634;
-  --marigold-bright: #0b497d;
-  --peach: #0b497d;
-  --coral: #0b497d;
-  --leaf-bright: #0b497d;
+  --marigold-bright: #1f6c9d;
+  --peach: #1f6c9d;
+  --coral: #1f6c9d;
+  --leaf-bright: #1f6c9d;
   --post-accent: #eab634;
-  --post-body: #0b497d;
+  --post-body: #1f6c9d;
 }
 
 body{ background: var(--ground); color: var(--paper); }
@@ -98,8 +103,10 @@ body{ background: var(--ground); color: var(--paper); }
 #mailing-list .signup-copy h2, .notfound h1{ color: var(--title); }
 
 /* text */
+/* On pink the lighter blue is only for larger text; small text there stays in
+   the darker one so it can be read. */
 .up-name, .track-name, #shop .shop-title,
-#support-us .welcome-block p{ color: var(--paper); }
+#support-us .welcome-block p{ color: #1f6c9d; }
 #stats .stat-num{ color: var(--title); }
 #stats .tc-views{ color: var(--small); }
 .up-date, #stats .stat-delta, .booking .contact-label{ color: var(--small); }
@@ -108,6 +115,18 @@ body{ background: var(--ground); color: var(--paper); }
 #shop .shop-desc, .booking .contact-desc{ color: var(--muted); }
 #photos figcaption{ color: #ffffff; }
 #video .video-caption a, .booking-strip-inner a{ color: var(--paper); }
+
+/* weights: 800 for names and short lines, 600 for longer reading */
+body{ line-height: 1.58; }
+body, .post-copy, .bio-text p, .lede, .fact dd{ font-weight: 600; }
+.up-name, .track-name, .video-caption span, .stat-num, .contact-label,
+#support-us .welcome-block p, #shop .shop-title,
+.footer-signup-copy strong{ font-weight: 800; letter-spacing: -0.02em; }
+.nav a, .up-date, .up-date span, .track-link, .breakdown-title,
+.video-caption a, .booking-strip-inner, .stat-label, .cta-btn, .shop-buy{ font-weight: 700; }
+#support-us .welcome-block p{ font-size: 1.35rem; line-height: 1.3; }
+#shop .shop-title{ font-size: 1.2rem; line-height: 1.2; }
+#shop .shop-desc{ margin-bottom: 18px; }
 
 /* buttons */
 .cta-btn, #support-us .cta-btn, .booking .cta-btn,

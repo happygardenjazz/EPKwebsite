@@ -1,102 +1,94 @@
-/* One green, yellow titles. Loaded last: it overrides the colours in the files above it. */
+/* Colours for the whole site: warm off-white and pink sections, yellow titles on
+   the off-white, navy everywhere else. Loaded last: it overrides the colours in
+   the files above it. */
 :root{
-  --ground: #1d534a;
+  --ground: #faf6ef;
   --title: #eab634;
+  --small: #123c5e;
   --btn: #eab634;
-  --btn-ink: #1b4440;
-  --frame: #faf3e8;
-  --panel: rgba(0,0,0,0.18);
-  --paper: #faf3e8;
-  --muted: rgba(250,243,232,0.82);
-  --line: rgba(250,243,232,0.2);
-  --line-strong: rgba(250,243,232,0.34);
-  --soil: #1d534a;
-  --soil-2: rgba(0,0,0,0.18);
+  --btn-ink: #123c5e;
+  --frame: #ffffff;
+  --panel: rgba(248,189,179,0.35);
+  --paper: #123c5e;
+  --muted: rgba(18,60,94,0.82);
+  --line: rgba(18,60,94,0.2);
+  --line-strong: rgba(18,60,94,0.34);
+  --soil: #faf6ef;
+  --soil-2: rgba(248,189,179,0.35);
   --marigold: #eab634;
-  --marigold-bright: #eab634;
-  --peach: #eab634;
-  --coral: #eab634;
-  --leaf-bright: #eab634;
+  --marigold-bright: #123c5e;
+  --peach: #123c5e;
+  --coral: #123c5e;
+  --leaf-bright: #123c5e;
   --post-accent: #eab634;
-  --post-body: #faf3e8;
-  --nr-bg: #1d534a;
-  --nr-accent: #eab634;
-  --nr-text: #faf3e8;
-  --nr-body: #faf3e8;
-  --nr-chip-bg: #eab634;
-  --nr-chip-fg: #1b4440;
-  --nr-rule: rgba(250,243,232,0.2);
-  --nr-quiet: rgba(250,243,232,0.82);
-  --nav-bg: #1b4440;
-  --banner-fade: #1d534a;
+  --post-body: #123c5e;
+  --nav-bg: #faf6ef;
+  --banner-fade: #faf6ef;
 }
-.newrelease, .gigpost, #shows, #music, #video, #support-us, #bio, #stats, #photos, .booking, #mailing-list, #shop{
-  --ground: #1d534a;
-  --title: #eab634;
-  --btn: #eab634;
-  --btn-ink: #1b4440;
-  --frame: #faf3e8;
-  --panel: rgba(0,0,0,0.18);
-  --paper: #faf3e8;
-  --muted: rgba(250,243,232,0.82);
-  --line: rgba(250,243,232,0.2);
-  --line-strong: rgba(250,243,232,0.34);
-  --soil: #1d534a;
-  --soil-2: rgba(0,0,0,0.18);
-  --marigold: #eab634;
-  --marigold-bright: #eab634;
-  --peach: #eab634;
-  --coral: #eab634;
-  --leaf-bright: #eab634;
-  --post-accent: #eab634;
-  --post-body: #faf3e8;
-  --nr-bg: #1d534a;
-  --nr-accent: #eab634;
-  --nr-text: #faf3e8;
-  --nr-body: #faf3e8;
-  --nr-chip-bg: #eab634;
-  --nr-chip-fg: #1b4440;
-  --nr-rule: rgba(250,243,232,0.2);
-  --nr-quiet: rgba(250,243,232,0.82);
+.gigpost, #music, #support-us, #stats, .booking, #shop{
+  --ground: #f8bdb3;
+  --title: #123c5e;
+  --small: #123c5e;
+  --btn: #123c5e;
+  --btn-ink: #faf6ef;
+  --frame: #faf6ef;
+  --panel: rgba(18,60,94,0.08);
+  --paper: #123c5e;
+  --muted: rgba(18,60,94,0.9);
+  --line: rgba(18,60,94,0.2);
+  --line-strong: rgba(18,60,94,0.34);
+  --soil: #f8bdb3;
+  --soil-2: rgba(18,60,94,0.08);
+  --marigold: #123c5e;
+  --marigold-bright: #123c5e;
+  --peach: #123c5e;
+  --coral: #123c5e;
+  --leaf-bright: #123c5e;
+  --post-accent: #123c5e;
+  --post-body: #123c5e;
 }
-.nav, .pagefoot{
-  --ground: #1b4440;
+#shows, #video, #bio, #photos, #mailing-list, .nav, .pagefoot{
+  --ground: #faf6ef;
   --title: #eab634;
+  --small: #123c5e;
   --btn: #eab634;
-  --btn-ink: #1b4440;
-  --frame: #faf3e8;
-  --panel: rgba(0,0,0,0.18);
-  --paper: #faf3e8;
-  --muted: rgba(250,243,232,0.82);
-  --line: rgba(250,243,232,0.2);
-  --line-strong: rgba(250,243,232,0.34);
-  --soil: #1b4440;
-  --soil-2: rgba(0,0,0,0.18);
+  --btn-ink: #123c5e;
+  --frame: #ffffff;
+  --panel: rgba(248,189,179,0.35);
+  --paper: #123c5e;
+  --muted: rgba(18,60,94,0.82);
+  --line: rgba(18,60,94,0.2);
+  --line-strong: rgba(18,60,94,0.34);
+  --soil: #faf6ef;
+  --soil-2: rgba(248,189,179,0.35);
   --marigold: #eab634;
-  --marigold-bright: #eab634;
-  --peach: #eab634;
-  --coral: #eab634;
-  --leaf-bright: #eab634;
+  --marigold-bright: #123c5e;
+  --peach: #123c5e;
+  --coral: #123c5e;
+  --leaf-bright: #123c5e;
   --post-accent: #eab634;
-  --post-body: #faf3e8;
-  --nr-bg: #1b4440;
-  --nr-accent: #eab634;
-  --nr-text: #faf3e8;
-  --nr-body: #faf3e8;
-  --nr-chip-bg: #eab634;
-  --nr-chip-fg: #1b4440;
-  --nr-rule: rgba(250,243,232,0.2);
-  --nr-quiet: rgba(250,243,232,0.82);
+  --post-body: #123c5e;
 }
 
 body{ background: var(--ground); color: var(--paper); }
 .nav{ background: var(--ground); }
-.nav, .pagefoot, .newrelease, .gigpost, #shows, #music, #video, #support-us,
+.nav, .pagefoot, .gigpost, #shows, #music, #video, #support-us,
 #bio, #stats, #photos, .booking, #mailing-list, #shop{
   background: var(--ground);
   color: var(--paper);
 }
 .site-banner{ background: var(--ground); }
+
+/* Music gets its own full-width band, with the elves along the bottom of it */
+#music{
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding-left: calc(50vw - 50%);
+  padding-right: calc(50vw - 50%);
+}
+#music{ padding-bottom: 190px; }
+@media (max-width: 860px){ #music{ padding-bottom: 136px; } }
+#music .critter{ --cgut: max(32px, calc((100vw - 1180px) / 2 + 32px)); }
 
 /* titles */
 #latest .section-title, #shows .section-title, #music .section-title,
@@ -106,11 +98,10 @@ body{ background: var(--ground); color: var(--paper); }
 #mailing-list .signup-copy h2, .notfound h1{ color: var(--title); }
 
 /* text */
-.release-blurb{ color: var(--paper) !important; }
 .up-name, .track-name, #shop .shop-title,
 #support-us .welcome-block p{ color: var(--paper); }
-.up-date, .ep-note strong, #stats .stat-num, #stats .stat-delta,
-#stats .tc-views, .booking .contact-label{ color: var(--title); }
+#stats .stat-num, #stats .tc-views{ color: var(--title); }
+.up-date, .ep-note strong, #stats .stat-delta, .booking .contact-label{ color: var(--small); }
 .ep-note p, #stats .reach-note, #stats .section-sub, #stats .bar-row-top,
 #stats .breakdown-title, #photos .section-sub, .tc-date, #shop .section-sub,
 #shop .shop-desc, .booking .contact-desc{ color: var(--muted); }
@@ -118,9 +109,9 @@ body{ background: var(--ground); color: var(--paper); }
 #video .video-caption a, .booking-strip-inner a{ color: var(--paper); }
 
 /* buttons */
-.cta-btn, .newrelease .cta-btn, #support-us .cta-btn, .booking .cta-btn,
+.cta-btn, #support-us .cta-btn, .booking .cta-btn,
 .notfound .cta-btn{ background: var(--btn); color: var(--btn-ink); }
-.cta-btn:hover, .newrelease .cta-btn:hover, #support-us .cta-btn:hover,
+.cta-btn:hover, #support-us .cta-btn:hover,
 .booking .cta-btn:hover, .notfound .cta-btn:hover{ background: var(--paper); color: var(--ground); }
 .booking .cta-btn-alt{ background: transparent; color: var(--title); box-shadow: inset 0 0 0 2px var(--title); }
 .booking .cta-btn-alt:hover{ background: var(--title); color: var(--ground); }
@@ -135,11 +126,7 @@ body{ background: var(--ground); color: var(--paper); }
 #stats .stats-top, .booking .contact-grid{ background: transparent; }
 #stats .bar-track{ background: var(--panel); }
 #stats .bar-fill{ background: var(--title); }
-.teaser-frame{ background: var(--panel); }
 .shop-grid.balanced .shop-card:nth-child(n) .shop-card-img{ background: var(--panel); }
 .shows-photo img, .frame{ border-color: var(--frame) !important; }
 ::selection{ background: var(--btn); color: var(--btn-ink); }
 :focus-visible{ outline-color: var(--title); }
-.release-lettering{
-  content: url(images/elf-text-yellow.png);
-}
